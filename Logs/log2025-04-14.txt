@@ -1,0 +1,36 @@
+2025-04-14 19:52:18,550 - BasePage.py:[38] - [INFO] - Navigating to http://qa.way2automation.com
+2025-04-14 19:52:18,589 - BasePage.py:[22] - [INFO] - Typing in an Element name_XPATH and entered value as Rahul Arora
+2025-04-14 19:52:18,610 - BasePage.py:[22] - [INFO] - Typing in an Element phone_XPATH and entered value as 9711111558
+2025-04-14 19:52:18,752 - BasePage.py:[22] - [INFO] - Typing in an Element email_XPATH and entered value as trainer@way2automation.com
+2025-04-14 19:52:18,843 - BasePage.py:[33] - [INFO] - Selecting from an Element country_XPATH and selected value as India
+2025-04-14 19:52:18,881 - BasePage.py:[22] - [INFO] - Typing in an Element city_XPATH and entered value as Delhi
+2025-04-14 19:52:18,897 - BasePage.py:[22] - [INFO] - Typing in an Element username_XPATH and entered value as rahularora1985
+2025-04-14 19:52:18,911 - BasePage.py:[22] - [INFO] - Typing in an Element password_XPATH and entered value as ssdfsdfsf
+2025-04-14 19:52:18,951 - BasePage.py:[17] - [INFO] - Clicking on an Element submit_XPATH
+2025-04-14 19:52:24,733 - BasePage.py:[38] - [INFO] - Navigating to http://qa.way2automation.com
+2025-04-14 19:52:24,946 - BasePage.py:[22] - [INFO] - Typing in an Element name_XPATH and entered value as Raman Arora
+2025-04-14 19:52:25,008 - BasePage.py:[22] - [INFO] - Typing in an Element phone_XPATH and entered value as 9999994664
+2025-04-14 19:52:25,040 - BasePage.py:[22] - [INFO] - Typing in an Element email_XPATH and entered value as info@way2automation.com
+2025-04-14 19:52:25,058 - BasePage.py:[33] - [INFO] - Selecting from an Element country_XPATH and selected value as Germany
+2025-04-14 19:52:25,075 - BasePage.py:[22] - [INFO] - Typing in an Element city_XPATH and entered value as Berlin
+2025-04-14 19:52:25,093 - BasePage.py:[22] - [INFO] - Typing in an Element username_XPATH and entered value as ramanarora1986
+2025-04-14 19:52:25,109 - BasePage.py:[22] - [INFO] - Typing in an Element password_XPATH and entered value as dsfsfds
+2025-04-14 19:52:25,148 - BasePage.py:[17] - [INFO] - Clicking on an Element submit_XPATH
+2025-04-14 19:53:52,008 - BasePage.py:[38] - [INFO] - Navigating to http://qa.way2automation.com
+2025-04-14 19:53:52,121 - BasePage.py:[22] - [INFO] - Typing in an Element name_XPATH and entered value as Rahul Arora
+2025-04-14 19:53:52,147 - BasePage.py:[22] - [INFO] - Typing in an Element phone_XPATH and entered value as 9711111558
+2025-04-14 19:53:52,165 - BasePage.py:[22] - [INFO] - Typing in an Element email_XPATH and entered value as trainer@way2automation.com
+2025-04-14 19:53:52,183 - BasePage.py:[33] - [INFO] - Selecting from an Element country_XPATH and selected value as India
+2025-04-14 19:53:52,202 - BasePage.py:[22] - [INFO] - Typing in an Element city_XPATH and entered value as Delhi
+2025-04-14 19:53:52,226 - BasePage.py:[22] - [INFO] - Typing in an Element username_XPATH and entered value as rahularora1985
+2025-04-14 19:53:52,247 - BasePage.py:[22] - [INFO] - Typing in an Element password_XPATH and entered value as ssdfsdfsf
+2025-04-14 19:53:52,297 - BasePage.py:[17] - [INFO] - Clicking on an Element submit_XPATH
+2025-04-14 19:53:59,186 - BasePage.py:[38] - [INFO] - Navigating to http://qa.way2automation.com
+2025-04-14 19:53:59,321 - BasePage.py:[22] - [INFO] - Typing in an Element name_XPATH and entered value as Raman Arora
+2025-04-14 19:53:59,343 - BasePage.py:[22] - [INFO] - Typing in an Element phone_XPATH and entered value as 9999994664
+2025-04-14 19:53:59,368 - BasePage.py:[22] - [INFO] - Typing in an Element email_XPATH and entered value as info@way2automation.com
+2025-04-14 19:53:59,387 - BasePage.py:[33] - [INFO] - Selecting from an Element country_XPATH and selected value as Germany
+2025-04-14 19:53:59,404 - BasePage.py:[22] - [INFO] - Typing in an Element city_XPATH and entered value as Berlin
+2025-04-14 19:53:59,421 - BasePage.py:[22] - [INFO] - Typing in an Element username_XPATH and entered value as ramanarora1986
+2025-04-14 19:53:59,448 - BasePage.py:[22] - [INFO] - Typing in an Element password_XPATH and entered value as dsfsfds
+2025-04-14 19:53:59,491 - BasePage.py:[17] - [INFO] - Clicking on an Element submit_XPATH
